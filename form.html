@@ -1,40 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <meta name="charset" content="UTF-8">
-        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="author" content="Brenna Waite">
-        <meta description="A review form for a fictional company and its products. Allows user to select a product and write a review and rate the product.">
+        <meta name="description" content="A review form for a fictional company and its products. Allows user to select a product and write a review and rate the product.">
+        <link rel="stylesheet" href="styles/form.css">
+        <title>Contact Us | Review a Product</title>
+        <script src="scripts/dropdown.js" defer></script>
     </head>
     <body>
         <header>Product Review</header>
         <main>
             <form method="get" action="review.html">
-                <select id="productname" name="Product Name" required>
-                    <option value="" diasbled selected>Select a Product ...</option>
+                <label for="Products">Which product would you like to tell us about?</label>
+                <select id="productname" name="Products" required>
+                    <option value="" disabled selected>Select a Product ...</option>
                 </select>
-                <input type="radio" id="rating-1star" name="overall rating" value="&star" reqired>
-                <input type="radio" id="rating-2star" name="overall rating" value="&star &star" reqired>
-                <input type="radio" id="rating-3star" name="overall rating" value="&star &star &star" reqired>
-                <input type="radio" id="rating-4star" name="overall rating" value="&star &star &star &star" required>
-                <input type="radio" id="rating-5star" name="overall rating" value="&star &star &star &star &star" required>
+                <input type="radio" id="rating-1star" name="rating" value="&star" required>
+                <input type="radio" id="rating-2star" name="rating" value="&star &star" required>
+                <input type="radio" id="rating-3star" name="rating" value="&star &star &star" required>
+                <input type="radio" id="rating-4star" name="rating" value="&star &star &star &star" required>
+                <input type="radio" id="rating-5star" name="rating" value="&star &star &star &star &star" required>
                 
-                <input type="date" id="installation date" name="Installation Date" required>
+                <input type="date" id="installed" name="Installation Date" required>
 
-                <input type="checkbox" id="durability" name="durability">
-                <input type="checkbox" id="ease" name="ease of use">
-                <input type="checkbox" id="performance" name="performance">
-                <input type="checkbox" id="design" name="design">
-                <input type="checkbox" id="compatibility" name="smart home compatibility">
+                <label for="feature">What features did you find useful in this product? Check all that apply.</label>
+                <input type="checkbox" id="durability" name="feature">
+                <input type="checkbox" id="ease" name="feature">
+                <input type="checkbox" id="performance" name="feature">
+                <input type="checkbox" id="design" name="feature">
                 
-                <textarea id="review">write a review (optional)</textarea>
+                <label for="review">Written Review (optional)</label>
+                <textarea id="review" name="review">write a review (optional)</textarea>
+                
+                <label for="name">Your Name (optional)</label>
+                <input type="text" id="name" name="name">
 
-                <input type="text" id="name" name="Your name (optional)">
+                <button id="submission" type="submit">Send Us Your Review</button>
             </form>
         </main>
         <footer>
-            <span id="currentyear">&copy </span>
-            <span id="lastModified">Last Updated </span>
+            <span id="currentyear">&copy</span>
+            <span id="lastModified">Last Updated</span>
         </footer>
     </body>
 </html>
