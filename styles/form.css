@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+}
+
+form {
+    max-width: 300px;
+    background-color: rgb(169, 169, 169);
+    color: black;
+}
+
+header{
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+footer{
+    width: 100%;
+    background-color: black;
+    color: white;
+}
