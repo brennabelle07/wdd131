@@ -2,6 +2,16 @@ body {
     font-family: sans-serif;
 }
 
+@media screen and (max-width: 440px) {
+    header {
+        margin: 0;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
 form {
     max-width: 300px;
     background-color: rgb(169, 169, 169);

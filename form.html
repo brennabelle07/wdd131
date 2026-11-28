@@ -17,18 +17,36 @@
                 <select id="productname" name="Products" required>
                     <option value="" disabled selected>Select a Product ...</option>
                 </select>
-                <input type="radio" id="rating-1star" name="rating" value="&star" required>
-                <input type="radio" id="rating-2star" name="rating" value="&star &star" required>
-                <input type="radio" id="rating-3star" name="rating" value="&star &star &star" required>
-                <input type="radio" id="rating-4star" name="rating" value="&star &star &star &star" required>
-                <input type="radio" id="rating-5star" name="rating" value="&star &star &star &star &star" required>
-                
-                <input type="date" id="installed" name="Installation Date" required>
+                <label for="rating1star">&star</label>
+                <input type="radio" id="rating1star" name="rating" value="1" required>
 
-                <label for="feature">What features did you find useful in this product? Check all that apply.</label>
+                <label for="rating2star">&star &star</label>
+                <input type="radio" id="rating2star" name="rating" value="2" required>
+
+                <label for="rating3star">&star &star &star</label>
+                <input type="radio" id="rating3star" name="rating" value="3" required>
+
+                <label for="rating4star">&star &star &star &star</label>
+                <input type="radio" id="rating4star" name="rating" value="4" required>
+
+                <label for="rating5star">&star &star &star &star &star</label>
+                <input type="radio" id="rating5star" name="rating" value="5" required>
+                
+                <label for="installed">Date Installed:</label>
+                <input type="date" id="installed" name="date" required>
+
+                <label>What features did you find useful in this product? Check all that apply.</label>
+                
+                <label for="durability">Durability</label>
                 <input type="checkbox" id="durability" name="feature">
+
+                <label for="ease">Ease of Use</label>
                 <input type="checkbox" id="ease" name="feature">
+
+                <label for="performance">Performance</label>
                 <input type="checkbox" id="performance" name="feature">
+
+                <label for="design">Design</label>
                 <input type="checkbox" id="design" name="feature">
                 
                 <label for="review">Written Review (optional)</label>
@@ -41,8 +59,8 @@
             </form>
         </main>
         <footer>
-            <span id="currentyear">&copy</span>
-            <span id="lastModified">Last Updated</span>
+            <span id="currentyear"></span>
+            <span id="lastModified"></span>
         </footer>
     </body>
 </html>
