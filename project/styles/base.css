@@ -67,6 +67,7 @@ h3 {
 div {
     display: flex;
     flex-direction: row-reverse;
+    flex-wrap: wrap;
     justify-content: center;
     align-self: center;
 }
@@ -121,4 +122,16 @@ div h2 {
     display: block;
     text-align: center;
     width: 90%
+}
+
+@media screen and (max-width="500px") {
+    form {
+        font-size:25px;
+    }
+
+    input {
+        height: 40px;
+    }
+
+    
 }
