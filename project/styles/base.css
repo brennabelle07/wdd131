@@ -1,0 +1,90 @@
+:root {
+    --light-color: #c1c3df;
+    --dark-color:#0c0a32;
+}
+
+body {
+    background-color: #c1c3df;
+    color: #0c0a32;
+    font-family: Handjet;
+}
+
+header, footer {
+    background-color:#0c0a32;
+    color: #c1c3df;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+#homebutton {
+    font-size: 20px;
+    color: #c1c3df;
+    margin: 20px;
+}
+
+header {
+    margin: 0 0 10px 0;
+}
+
+footer {
+    margin: 0 10px 0 0;
+}
+
+p {
+    padding: 10px 10%;
+    font-size: 22px;
+}
+
+img {
+    max-width: 500px;
+}
+
+#notice {
+    text-align: center;
+    font-size: 18px;
+}
+
+.insignia {
+    max-width: 100px;
+}
+
+h1, h2, h3 {
+    font-family: Sixtyfour;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+div {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-self: center;
+}
+
+div article {
+    display: block;
+    margin: 20px;
+    max-width: 200px;
+    color: var(--light-color);
+    background-color: var(--dark-color);
+    padding: 20px;
+    border-radius: 20%;
+}
+
+div article a {
+    color: var(--light-color)
+}
