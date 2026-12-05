@@ -47,10 +47,6 @@ img {
     font-size: 18px;
 }
 
-.insignia {
-    max-width: 100px;
-}
-
 h1, h2, h3 {
     font-family: Sixtyfour;
     text-align: center;
@@ -87,4 +83,42 @@ div article {
 
 div article a {
     color: var(--light-color)
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+label {
+    text-align: center;
+
+}
+
+input {
+    width: 35%;
+    margin: 0 auto;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+}
+
+#userfile {
+    display: flex;
+    flex-direction: column;
+}
+
+div h2 {
+    display: block;
+    width: 90%;
+    margin: 0 auto
+}
+
+.large {
+    display: block;
+    text-align: center;
+    width: 90%
 }

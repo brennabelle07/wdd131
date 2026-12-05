@@ -6,15 +6,15 @@ const savedFirst = localStorage.getItem('firstName');
 const savedLast = localStorage.getItem('lastName');
 
 if (savedRole !== null) {
-    if (userRole === 'Officer') {
+    if (savedRole === 'Officer') {
         document.getElementById('userfile').innerHTML = `
-            <h2>Officer ${lastName}</h2>
+            <h2>Officer ${savedLast}</h2>
             <p class="large">Verified WEB Personnel</p>
         `
     }
-    else if (userRole === 'Civilian') {
+    else if (savedRole === 'Civilian') {
         document.getElementById('userfile').innerHTML = `
-            <h2>${firstName} ${lastName}</h2>
+            <h2>${savedFirst} ${savedLast}</h2>
             <p class="large">Registered WEB Civilian</p>
         `
     }
