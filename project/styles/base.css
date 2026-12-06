@@ -133,5 +133,8 @@ div h2 {
         height: 40px;
     }
 
-    
+    div article {
+        display: flex;
+        flex-direction: column;
+    }
 }
