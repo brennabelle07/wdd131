@@ -1,0 +1,30 @@
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body h1 {
+    margin: 2rem;
+}
+
+h2 {
+    font-size: 50px;
+    padding: 0;
+    margin: 10px;
+}
+
+article{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+article p {
+    text-align: center;
+    padding: 5px 0;
+    margin: 3px;
+    white-space: nowrap;   
+}

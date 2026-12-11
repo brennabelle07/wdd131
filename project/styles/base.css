@@ -3,6 +3,10 @@
     --dark-color:#0c0a32;
 }
 
+#auth {
+    font-size: 22px;
+}
+
 body {
     background-color: #c1c3df;
     color: #0c0a32;
@@ -12,7 +16,12 @@ body {
 header, footer {
     background-color:#0c0a32;
     color: #c1c3df;
-    padding: 20px;
+    padding:  22px;
+    margin: 0 auto;
+}
+
+header h1 {
+    margin: 20px
 }
 
 a {
@@ -20,22 +29,16 @@ a {
 }
 
 #homebutton {
-    font-size: 20px;
+    font-size: 30px;
     color: #c1c3df;
-    margin: 20px;
-}
-
-header {
-    margin: 0 0 10px 0;
-}
-
-footer {
-    margin: 0 10px 0 0;
+    margin-inline: auto;
+    width: 300px;
 }
 
 p {
     padding: 10px 10%;
-    font-size: 22px;
+    font-size: 25px;
+    margin: 10px;
 }
 
 img {
@@ -53,15 +56,17 @@ h1, h2, h3 {
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 43px;
+    margin: 70px;
 }
 
 h2 {
-    font-size: 30px;
+    font-size: 25px;
+    margin: 60px;
 }
 
 h3 {
-    font-size: 20px;
+    font-size: 22px;
 }
 
 div {
@@ -79,7 +84,7 @@ div article {
     color: var(--light-color);
     background-color: var(--dark-color);
     padding: 20px;
-    border-radius: 20%;
+    border-radius: 5%;
 }
 
 div article a {
